@@ -55,3 +55,5 @@ Este material se construyó sobre las bases de excelentes autores y referentes d
 [How Dashboard design helps you make better semantic models - Tabular Editor Blog](https://tabulareditor.com/blog/how-dashboard-design-helps-you-make-better-semantic-models)
 
 [Choosing a good chart (PDF) - Extreme Presentation](https://extremepresentation.com/wp-content/uploads/choosing-a-good-chart-09-1.pdf)
+
+[Storytelling wiht Data - Cole Nussbaumer Knaflic](https://www.storytellingwithdata.com/)
