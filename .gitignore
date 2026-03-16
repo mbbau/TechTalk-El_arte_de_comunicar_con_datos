@@ -1,3 +1,8 @@
+# Datos privados de la Pulse Survey
+data/raw/
+*.xlsx
+*.csv
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
