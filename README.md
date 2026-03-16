@@ -46,12 +46,12 @@ Evaluamos cómo se sienten los Exominders respecto a los proyectos que tienen as
 # 📚 Referencias y Lecturas Recomendadas
 Este material se construyó sobre las bases de excelentes autores y referentes de la industria. Te invito a profundizar en los siguientes artículos:
 
-(Introducing the 3-30-300 rule for better reports - SQLBI)[https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/]
+[Introducing the 3-30-300 rule for better reports - SQLBI](https://www.sqlbi.com/articles/introducing-the-3-30-300-rule-for-better-reports/)
 
-(The balance between data and context - Claus O. Wilke)[https://clauswilke.com/dataviz/balance-data-context]
+[The balance between data and context - Claus O. Wilke](https://clauswilke.com/dataviz/balance-data-context)
 
-(Data Visualization best practices for Power BI reports - Tabular Editor Blog)[https://tabulareditor.com/blog/data-visualization-best-practices-for-power-bi-reports]
+[Data Visualization best practices for Power BI reports - Tabular Editor Blog](https://tabulareditor.com/blog/data-visualization-best-practices-for-power-bi-reports)
 
-(How Dashboard design helps you make better semantic models - Tabular Editor Blog)[https://tabulareditor.com/blog/how-dashboard-design-helps-you-make-better-semantic-models]
+[How Dashboard design helps you make better semantic models - Tabular Editor Blog](https://tabulareditor.com/blog/how-dashboard-design-helps-you-make-better-semantic-models)
 
-(Choosing a good chart (PDF) - Extreme Presentation)[https://extremepresentation.com/wp-content/uploads/choosing-a-good-chart-09-1.pdf]
+[Choosing a good chart (PDF) - Extreme Presentation](https://extremepresentation.com/wp-content/uploads/choosing-a-good-chart-09-1.pdf)
