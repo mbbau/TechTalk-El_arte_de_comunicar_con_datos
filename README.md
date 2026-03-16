@@ -24,22 +24,22 @@ A continuación, analizamos dos ejemplos reales de una encuesta interna (Pulse S
 ## **Caso 1: Evolución del Sentimiento Organizacional**
 Analizamos cómo fluye el bienestar del equipo a lo largo de los meses.
 
-* **❌ Antes**: * [Insertar imagen del streamgraph inicial con colores pastel]
+* **❌ Antes**: ![Sentiment-bar-chart]({6619B466-3479-4CBF-849E-350EDBA61B7C}.png)
 
-* **🔍 Análisis del problema**: El gráfico original utilizaba colores por defecto que no transmitían urgencia ni positividad. Además, al "explotar" los datos, se perdía la relación real de los sentimientos de una misma persona (alguien comprometido pero estresado ocultaba el riesgo de burnout). Faltaba contexto sobre qué significaba el grosor del gráfico.
+* **🔍 Análisis del problema**: El gráfico original utilizaba bar charts, que no conectaban los sentimientos entre una encuesta y la siguiente, como así tampoco permitian tener una nocion clara del estado general en terminos de sentimientos positivos y/o negativos, y sus combinaciones. Además, al tener una gran variedad de sentimientos al mismo tiempo, esto dificultaba la legibilidad del gráfico final.
 
-* **✅ Después**: * [Insertar imagen de nuestro gráfico final con callouts y colores]
+* **✅ Después**: ![Streamchart](image.png)
 
     **La mejora**: Agrupamos a los usuarios por su "salud emocional" (Saludable, Mixed Feelings, Crítico) aplicando una paleta de semáforo. Añadimos un subtítulo descriptivo, cuadros de ejemplos de sentimientos para RRHH y una anotación (callout) explicando que el grosor representa el volumen total de participación.
 
 ## **Caso 2: Nivel de Satisfacción en Proyectos**
 Evaluamos cómo se sienten los Exominders respecto a los proyectos que tienen asignados.
 
-* **❌ Antes**: * [Insertar imagen del gráfico de barras o Excel con números del 1 al 10]
+* **❌ Antes**: ![projects-pie-charts]({979C6266-35C0-47E2-A36F-AA1FB580B19F}.png)
 
-* **🔍 Análisis del problema**: Mostrar una escala numérica del 1 al 10 genera una altísima carga cognitiva para el espectador, que debe traducir mentalmente qué significa cada número. Las leyendas separadas forzaban a la vista a ir y venir para entender la temporalidad.
+* **🔍 Análisis del problema**: Utilizar dos gráficos de torta (Pie Charts) para comparar resultados entre diferentes períodos es una práctica que genera altísima carga cognitiva. Al cerebro humano le resulta muy difícil comparar ángulos y áreas entre dos círculos separados. A esto se le suma el uso de una escala numérica del 1 al 10, lo que obligaba al espectador a buscar el color en la leyenda y luego "traducir" mentalmente qué significaba ese número. Además, al no mantener el orden de los diferentes resultados, esto dificultaba aún más entender y visualizar cómo evoluciona esta variable en el tiempo.
 
-* **✅ Después**: * [Insertar imagen del gráfico de Excel final limpio]
+* **✅ Después**: ![comparison-bar-chart]({E8AFF3E1-8E64-46DC-ADD1-291DC92CA783}.png)
 
     **La mejora**: Reemplazamos los números fríos por etiquetas semánticas claras ("Apasionado/a", "Satisfecho/a", etc.). Eliminamos las líneas de cuadrícula innecesarias e integramos la leyenda directamente en los colores del subtítulo, guiando la lectura hacia la conclusión principal del análisis.
 
